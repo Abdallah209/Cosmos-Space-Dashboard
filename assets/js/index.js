@@ -1,8 +1,7 @@
-const NASA_API_KEY = "DEMO_KEY";
+const NASA_API_KEY = "https://science.nasa.gov/wp-json/wp/v2/apod-basic";
 
-// بيانات الكواكب مطابقة للصور والمعطيات الفلكية
 const PLANETS_DATA = [
-  {
+{
     id: "uranus",
     name: "Uranus",
     distanceAu: "19.19 AU",
