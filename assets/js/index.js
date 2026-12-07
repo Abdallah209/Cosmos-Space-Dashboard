@@ -331,7 +331,6 @@ const PLANETS_DATA = [
   }
 ];
 
-// بيانات الإطلاقات الظاهرة في الصور
 const LAUNCHES_DATA = [
   {
     id: "oneweb-21",
@@ -462,7 +461,6 @@ const LAUNCHES_DATA = [
   }
 ];
 
-// التنقل بين الأقسام والقائمة الجانبية للموبايل
 function initNavigation() {
   const sidebar = document.getElementById("sidebar");
   const sidebarToggle = document.getElementById("sidebar-toggle");
@@ -523,7 +521,6 @@ function initNavigation() {
   });
 }
 
-// تحديث الكواكب وجدول المقارنة
 function renderPlanetsSection(selectedId = "jupiter") {
   const planetsGrid = document.getElementById("planets-grid");
   const comparisonTbody = document.getElementById("planet-comparison-tbody");
@@ -660,7 +657,6 @@ function selectPlanet(planetId, rerenderCards = true) {
   }
 }
 
-// تحديث قسم الإطلاقات
 function renderLaunchesSection() {
   const featuredContainer = document.getElementById("featured-launch");
   const launchesGrid = document.getElementById("launches-grid");
@@ -840,7 +836,6 @@ function renderLaunchesSection() {
   if (countMobile) countMobile.textContent = `${LAUNCHES_DATA.length}`;
 }
 
-// جلب بيانات NASA APOD لقسم Today in Space
 function initApodSection() {
   const dateInput = document.getElementById("apod-date-input");
   const dateWrapper = document.querySelector(".date-input-wrapper");
@@ -884,7 +879,7 @@ function initApodSection() {
 
     try {
       const res = await fetch(
-        `https://api.nasa.gov/planetary/apod?api_key=${NASA_API_KEY}&date=${dateStr}`
+        `https://api.nasa.gov/planetary/apod?=${NASA_API_KEY}&date=${dateStr}`
       );
       if (!res.ok) throw new Error("APOD request failed");
       const data = await res.json();
