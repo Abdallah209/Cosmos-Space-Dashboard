@@ -14,7 +14,6 @@ const PLANET_META = {
 let planetsCache = [];
 let launchesCache = [];
 
-// 1) التنقل بين السكاشن (إظهار السكشن المطلوب وإخفاء الباقي بكلاس hidden)
 function initNavigation() {
   const sidebar = document.getElementById("sidebar");
   const sidebarToggle = document.getElementById("sidebar-toggle");
